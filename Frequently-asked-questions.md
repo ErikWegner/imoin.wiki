@@ -29,3 +29,9 @@ There are two ways to access the Icinga/Nagios backend. The old way works by dir
 4. Username and password may be neccessary to access the backend.
 
 ## It does not work!
+
+Open the configured URL in a browser.
+For the CGI version, append `/status.cgi?jsonoutput` to the URL to check the settings.
+For the API version, append `/api/v1/objects/hosts` to the URL to check the settings.
+
+If you see valid JSON data, please report an [issue](../issues) here.
