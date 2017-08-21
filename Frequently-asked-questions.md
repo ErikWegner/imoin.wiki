@@ -1,15 +1,31 @@
 ## How do I install the add-on?
 
-Visit the Add-On page https://addons.mozilla.org/de/firefox/addon/imoin/ with your Firefox browser and click the  button "Add to Firefox".
+**Firefox:** Visit the Add-On page https://addons.mozilla.org/de/firefox/addon/imoin/ with your Firefox browser and click the button "Add to Firefox".
 
-## How do I configure the add-on?
+**Chrome:** The process is described here: https://github.com/ErikWegner/imoin/releases/tag/WebExtensions_16.0.2
+
+## How do I access the add-on configuration?
+
+### How do I access the add-on configuration in Firefox?
 
 1. Click on the menu button to expand the menu panel.
 2. Click Add-ons. The Add-ons Manager page will open.
 3. Click on "Settings" for the imoin Add-on.
-4. The first setting is the path to your icinga or nagios instance. Insert the path to the cgi-bin folder here.
-5. If required, change the refresh interval.
 
-## Authentication error!
+### How do I access the add-on configuration in Chrome?
 
-The Add-on does not handle authentication itself. At the moment, open the icinga/nagios status page yourself, enter the credentials as required. After that, the Add-on runs fine and you can close the tab. As long as Firefox keeps you authenticated, the Add-on can perform the checks.
+1. Visit chrome://extensions in your browser
+2. Click "Options" for the imoin extension.
+
+## How do I configure the add-on?
+
+There are two ways to access the Icinga/Nagios backend. The old way works by directly querying cgi scripts. This works for some older Nagios versions and Icinga 1. Icinga 2 comes with an integrated API.
+
+1. Select which backend to use (CGI or Icinga 2 API).
+2. Select the URL to access the backend.
+    For CGI, this may look like https://www.example.com/cgi-bin/
+    For Icinga 2 API, this may look like https://www.example.com/api
+3. The timer period sets the interval in minutes for updating the status information.
+4. Username and password may be neccessary to access the backend.
+
+## It does not work!
