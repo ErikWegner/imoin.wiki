@@ -16,6 +16,6 @@ There are two ways to access the Icinga/Nagios backend. The old way works by dir
 1. Select which backend to use (CGI or Icinga 2 API).
 2. Select the URL to access the backend.
    * For CGI, this may look like https://www.example.com/cgi-bin/
-   * For Icinga 2 API ([setup instructions](https://www.icinga.com/docs/icinga2/latest/doc/12-icinga2-api/)), this may look like https://www.example.com/api. To test the correct value, copy the path to a browser address bar, add _api/v1/status_ and it should open the status response.
+   * For Icinga 2 API ([setup instructions](https://www.icinga.com/docs/icinga2/latest/doc/12-icinga2-api/)), this may look like https://www.example.com/api. To test the correct value, copy the path to a browser address bar, add _/v1/status_ and it should open the status response.
 3. The timer period sets the interval in minutes for updating the status information.
 4. Username and password may be neccessary to access the backend.
