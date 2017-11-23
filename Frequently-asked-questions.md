@@ -8,8 +8,15 @@ See [[Configuration]]
 
 ## It does not work!
 
-Open the configured URL in a browser.
-For the CGI version, append `/status.cgi?jsonoutput` to the URL to check the settings.
-For the API version, append `/v1/status` to the URL to check the settings.
+Open the configured URL in a browser and append the following path parts:
+
+Monitoring instance  | Path to append
+-------------------- | --------------
+CGI (Icinga 1.x)     | `/status.cgi?jsonoutput`
+API (Icinga 2.x)     | `/v1/status`
+Nagios Core (4.0.7+) | `/cgi-bin/statusjson.cgi`
 
 If you see valid JSON data, please report an [issue](../issues) here.
+
+If you use a self signed certificate, add it to the browser's trusted certificates.
+
