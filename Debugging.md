@@ -12,4 +12,8 @@ To help analyze a problem, follow this guide:
 7. Click _Refresh_ in the panel.
 8. Go back to the developer tools window.
 9. Switch to the networking tab.
-10. Examine the logged connections. 
+10. Examine the logged connections.
+    ![Network tab](images/devtools_networktab.png)
+    * Does the request address look valid?
+    * Which status code did the server return?
+    * What response did the server send back?
